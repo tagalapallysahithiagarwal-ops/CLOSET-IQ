@@ -1,0 +1,12 @@
+.DS_Store
+.env
+.env.*.local
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.db
+backend/uploads/*
+!backend/uploads/.gitkeep
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/

@@ -1,0 +1,4 @@
+# Optional local CPU vision runtime. First analysis downloads the CLIP model weights.
+torch>=2.6,<3
+transformers>=4.47,<5
+safetensors>=0.4
